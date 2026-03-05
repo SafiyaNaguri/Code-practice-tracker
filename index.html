@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Code Practice Tracker</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Code Practice Tracker</h1>
+
+    <div class="theme-toggle" onclick="toggleDarkMode()">
+        <span id="themeIcon">🌙</span>
+    </div>
+
+    <!-- Add Problem Form -->
+    <div class="form">
+    <input type="text" id="problemName" placeholder="Problem Name">
+    
+    <select id="difficulty">
+        <option value="Easy">Easy</option>
+        <option value="Medium">Medium</option>
+        <option value="Hard">Hard</option>
+    </select>
+
+   
+    <button onclick="addProblem()">Add</button>
+</div>
+
+    <!-- Search -->
+    <input type="text" id="searchInput" placeholder="Search Problem" onkeyup="displayProblems()">
+
+    <!-- Filter -->
+    <select id="filterDifficulty" onchange="displayProblems()">
+        <option value="All">All</option>
+        <option value="Easy">Easy</option>
+        <option value="Medium">Medium</option>
+        <option value="Hard">Hard</option>
+    </select>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div id="progressBar"></div>
+    </div>
+
+    <!-- Problem List -->
+    <ul id="problemList"></ul>
+
+    <!-- Stats -->
+    <div class="stats">
+        <p id="statsText"></p>
+    </div>
+
+    <!-- Goal Section -->
+    <div class="goal-section">
+        <h3>Daily Goal</h3>
+        <input type="number" id="dailyGoal" placeholder="Set daily goal">
+        <button onclick="setGoal()">Set Goal</button>
+
+        <p id="goalStatus"></p>
+        <p id="streakStatus"></p>
+    </div>
+
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s ease;
+}
+
+.container {
+    width: 550px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input, select {
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+#searchInput {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+#filterDifficulty {
+    margin-bottom: 15px;
+}
+
+.progress-container {
+    width: 100%;
+    height: 18px;
+    background: rgba(255,255,255,0.3);
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: #00ffae;
+    transition: width 0.4s ease;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    background: rgba(255,255,255,0.2);
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.stats {
+    margin-top: 10px;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* Difficulty Colors */
+.Easy { color: #00ffae; font-weight: 600; }
+.Medium { color: #ffd166; font-weight: 600; }
+.Hard { color: #ff4d6d; font-weight: 600; }
+
+/* Dark Mode */
+.dark {
+    background: #0f172a;
+}
+
+.dark .container {
+    background: rgba(30, 41, 59, 0.8);
+}
+.goal-section {
+    margin-top: 15px;
+    padding: 10px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 12px;
+}
+
+.goal-section input {
+    width: 100px;
+    margin-right: 8px;
+}
+
+.goal-section button {
+    background: #00ffae;
+    color: black;
+}
+.theme-toggle {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.theme-toggle:hover {
+    transform: scale(1.2);
+}
+.form input {
+    flex: 1;
+}
